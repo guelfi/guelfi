@@ -1,10 +1,11 @@
 # Marco Guelfi
 
-**Analista de Sistemas · Tech Lead · Desenvolvedor Full Stack Sênior C#/.NET**
+**Analista de Sistemas · Tech Lead · Desenvolvedor Full Stack Sênior C#/.NET/Java**
 
 +35 anos transformando necessidades de negócio em software — do MS-DOS à era da IA.
 
-🌐 [guelfi.com.br](https://www.guelfi.com.br) · 💼 [LinkedIn](https://www.linkedin.com/in/mguelfi/) · 📧 guelfi@msn.com · 📱 (11) 97574-7470
+💳 [Mobicard](https://www.mobicard.com.br/@guelfi) · 💼 [LinkedIn](https://www.linkedin.com/in/mguelfi/) · 🐙 [GitHub](https://github.com/guelfi) · 🌐 [guelfi.com.br](https://guelfi.com.br)
+📧 guelfi@msn.com · 📱 (11) 97574-7470
 
 ---
 
@@ -18,7 +19,7 @@
 
 ## Experiência atual
 
-- **Desenvolvedor Sênior** — **Xipptech / Xipp Benefícios** *(Abr/2026 — atual)*: desenvolvimento e evolução dos produtos **MeuRH360** em C#/.NET Core e **RH Protegido / EU Protegido** em Java, em ambiente de benefícios corporativos
+- **Desenvolvedor Sênior C#/.NET/Java** — **Xipptech / Xipp Benefícios** *(Abr/2026 — atual)*: desenvolvimento e evolução dos produtos **MeuRH360** em C#/.NET Core e **RH Protegido / EU Protegido** em Java, em ambiente de benefícios corporativos
 - **Product Owner** — **Mobicard** *(Mar/2022 — atual)*: plataforma de cartões de visita digital no ar e captando clientes — [mobicard.com.br](https://www.mobicard.com.br)
 
 ### Trajetória recente
@@ -26,14 +27,14 @@
 | Período | Papel | Empresa |
 |---|---|---|
 | Ago/2025 — Mar/2026 | Analista de Sistemas | EBD — implantação de sistemas, integrações TOTVS/VAPZA/Sensedia, automações Python, Oracle/Winthor |
-| 2024 | Tech Lead | Kulltech — .NET Core/C# com SQL Server, back-end e API REST |
+| Jun/2024 — Jul/2025 | Tech Lead | Kulltech — .NET Core/C# com SQL Server, back-end e API REST |
 | Nov/2022 — Abr/2024 | Tech Lead | Lis2b/HeadsOn — C/C++ ISO8583 para instituição financeira, SLC (MongoDB + C#) para banco digital, Azure DevOps |
 
 ## Projetos próprios
 
 Produtos SaaS que especifiquei, desenvolvi e mantenho em produção:
 
-- **[Mobicard](https://mobicard.com.br)** — cartões de visita digitais *(em produção, captando clientes)*
+- **[Mobicard](https://www.mobicard.com.br)** — cartões de visita digitais *(em produção, captando clientes)*
 - **[Batuara.net](https://github.com/guelfi/Batuara.net)** — SaaS de gestão para terreiros e casas espirituais
 - **[Alugue.me](https://github.com/guelfi/allugme)** — plataforma de aluguel de itens entre pessoas
 - **[HealthCore](https://github.com/guelfi/HealthCore)** — gestão para clínicas e consultórios
@@ -42,8 +43,8 @@ Produtos SaaS que especifiquei, desenvolvi e mantenho em produção:
 
 ## Stack
 
-`C#` `.NET / .NET Core` `Java` `Python` `C/C++` `JavaScript/TypeScript` `Node.js` `React` `SQL Server` `Oracle` `MongoDB` `PostgreSQL` `MySQL` `Docker` `Nginx` `Linux` `Azure` `Oracle Cloud` `GitHub Actions` `CI/CD` `SCRUM`
+`C#` `.NET / .NET Core` `Java` `Python` `C/C++` `JavaScript/TypeScript` `Node.js` `React` `Angular` `PHP` `Laravel` `SQL Server` `Oracle` `MongoDB` `PostgreSQL` `MySQL` `Docker` `Nginx` `Linux` `Azure` `Oracle Cloud` `GitHub Actions` `CI/CD` `SCRUM`
 
 ---
 
-📄 **[Currículo completo (PDF)](https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf)** · Disponível para novos projetos, parcerias e oportunidades freelance/remoto
+📄 **[Currículo completo (PDF)](https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=6)** · **Disponibilidade:** Imediata para novos projetos e desafios
