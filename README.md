@@ -29,6 +29,8 @@
 | Ago/2025 — Mar/2026 | Analista de Sistemas | EBD — implantação de sistemas, integrações TOTVS/VAPZA/Sensedia, automações Python, Oracle/Winthor |
 | Jun/2024 — Jul/2025 | Tech Lead | Kulltech — .NET Core/C# com SQL Server, back-end e API REST |
 | Nov/2022 — Abr/2024 | Tech Lead | Lis2b/HeadsOn — C/C++ ISO8583 para instituição financeira, SLC (MongoDB + C#) para banco digital, Azure DevOps |
+| Jan/2014 — Dez/2021 | Sócio-proprietário & Gestor | Quatervois — empreendedorismo no varejo (5 lojas em SP) + loja virtual em nopCommerce (.NET) |
+| 2006 — 2013 | Coordenador / Líder Técnico / Dev Sênior .NET | FNAC Brasil (ITLab), SubMarino Viagens, Grupo B2W (Submarino/Americanas/Shoptime) e IDS Scheer (Ingram Micro) |
 
 ## Projetos próprios
 
@@ -47,4 +49,4 @@ Produtos SaaS que especifiquei, desenvolvi e mantenho em produção:
 
 ---
 
-📄 **[Currículo completo (PDF)](https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=7)** · **Disponibilidade:** Imediata para novos projetos e desafios
+📄 **[Currículo completo (PDF)](https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=8)** · **Disponibilidade:** Imediata para novos projetos e desafios
