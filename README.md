@@ -44,6 +44,10 @@ Produtos SaaS e projetos que especifiquei, desenvolvi e mantenho:
 - **[Bela360](https://github.com/guelfi/bela360)** — gestão e automação para salões de beleza e barbearias via WhatsApp *(agenda inteligente, CRM e fidelidade)*
 - **[Barbear.IA](https://github.com/guelfi/Barbear.IA)** — agendamento inteligente para barbearias
 
+## Contribuição Open Source
+
+- **[Carcará Code](https://github.com/Yg0rAndrade/carcara-code)** *(IDE minimalista para Claude Code)* — PR enviada e aceita pelo mantenedor original ([commit](https://github.com/guelfi/carcara-code/commit/e9c69955d8a4d543745e5c397872c7c769e5b904)): identifiquei e corrigi bug de compatibilidade no Linux/GNOME (`app_id` ASCII em Electron para agrupamento correto do ícone na dock).
+
 ## Stack
 
 `C#` `.NET / .NET Core` `Java` `Python` `C/C++` `JavaScript/TypeScript` `Node.js` `React` `Angular` `PHP` `Laravel` `SQL Server` `Oracle` `MongoDB` `PostgreSQL` `MySQL` `Docker` `Nginx` `Linux` `Azure` `Oracle Cloud` `GitHub Actions` `CI/CD` `SCRUM`
