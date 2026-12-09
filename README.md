@@ -34,10 +34,10 @@
 
 ## Projetos próprios
 
-Produtos SaaS que especifiquei, desenvolvi e mantenho em produção:
+Produtos SaaS e projetos que especifiquei, desenvolvi e mantenho:
 
 - **[Mobicard](https://www.mobicard.com.br)** — cartões de visita digitais *(em produção, captando clientes)*
-- **[Batuara.net](https://github.com/guelfi/Batuara.net)** — SaaS de gestão para terreiros e casas espirituais
+- **[Batuara.net](https://github.com/guelfi/Batuara.net)** — CMS exclusivo da Casa de Caridade Caboclo Batuara *(PublicWebsite + AdminDashboard para gestão da casa — projeto social open source)*
 - **[Alugue.me](https://github.com/guelfi/allugme)** — plataforma de aluguel de itens entre pessoas
 - **[HealthCore](https://github.com/guelfi/HealthCore)** — gestão para clínicas e consultórios
 - **[Pet360](https://github.com/guelfi/pet360)** — plataforma SaaS para negócios pet: clínicas, petshops, hotéis e creches *(prontuário eletrônico, carteira de vacinas e agendamento via WhatsApp)*
