@@ -49,4 +49,4 @@ Produtos SaaS que especifiquei, desenvolvi e mantenho em produção:
 
 ---
 
-📄 **[Currículo completo (PDF)](https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=8)** · **Disponibilidade:** Imediata para novos projetos e desafios
+📄 **[Currículo completo (PDF)](https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=9)** · **Disponibilidade:** Imediata para novos projetos e desafios
