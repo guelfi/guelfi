@@ -40,7 +40,8 @@ Produtos SaaS que especifiquei, desenvolvi e mantenho em produção:
 - **[Batuara.net](https://github.com/guelfi/Batuara.net)** — SaaS de gestão para terreiros e casas espirituais
 - **[Alugue.me](https://github.com/guelfi/allugme)** — plataforma de aluguel de itens entre pessoas
 - **[HealthCore](https://github.com/guelfi/HealthCore)** — gestão para clínicas e consultórios
-- **[Unisystem](https://github.com/guelfi/Unisystem)** — sistema de gestão *(em produção)*
+- **[Pet360](https://github.com/guelfi/pet360)** — plataforma SaaS para negócios pet: clínicas, petshops, hotéis e creches *(prontuário eletrônico, carteira de vacinas e agendamento via WhatsApp)*
+- **[Bela360](https://github.com/guelfi/bela360)** — gestão e automação para salões de beleza e barbearias via WhatsApp *(agenda inteligente, CRM e fidelidade)*
 - **[Barbear.IA](https://github.com/guelfi/Barbear.IA)** — agendamento inteligente para barbearias
 
 ## Stack
