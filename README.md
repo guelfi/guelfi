@@ -44,8 +44,9 @@ Produtos SaaS e projetos que especifiquei, desenvolvi e mantenho:
 - **[Bela360](https://github.com/guelfi/bela360)** — gestão e automação para salões de beleza e barbearias via WhatsApp *(agenda inteligente, CRM e fidelidade)*
 - **[Barbear.IA](https://github.com/guelfi/Barbear.IA)** — agendamento inteligente para barbearias
 
-## Contribuição Open Source
+## Contribuições Open Source
 
+- **[Phonebox](https://github.com/ersinkoc/phonebox)** *(+16k estrelas · painel de mesa e touch control deck para Android/Windows/Linux/macOS)* — **[PR #1572](https://github.com/ersinkoc/phonebox/pull/1572)** aceita e mesclada pelo mantenedor ([meu fork](https://github.com/guelfi/phonebox)): implementei em Kotlin (Android) e JavaScript o acesso às configurações de mídia do celular no Windows/Linux, seleção de fonte por widget (*Now playing*) com i18n em 24 variantes de idioma, persistência da escolha e testes automatizados de UI.
 - **[Carcará Code](https://github.com/Yg0rAndrade/carcara-code)** *(IDE minimalista para Claude Code)* — PR enviada e aceita pelo mantenedor original ([commit](https://github.com/guelfi/carcara-code/commit/e9c69955d8a4d543745e5c397872c7c769e5b904)): identifiquei e corrigi bug de compatibilidade no Linux/GNOME (`app_id` ASCII em Electron para agrupamento correto do ícone na dock).
 
 ## Stack
@@ -54,4 +55,4 @@ Produtos SaaS e projetos que especifiquei, desenvolvi e mantenho:
 
 ---
 
-📄 **[Currículo completo (PDF)](https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=10)** · **Disponibilidade:** Imediata para novos projetos e desafios
+📄 **[Currículo completo (PDF)](https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=11)** · **Disponibilidade:** Imediata para novos projetos e desafios
