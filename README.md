@@ -6,7 +6,7 @@
 
 <a href="https://www.linkedin.com/in/mguelfi/"><img src="https://img.shields.io/badge/LINKEDIN-0f1520?style=for-the-badge&logo=linkedin&logoColor=6c8cff" alt="LinkedIn" /></a>
 <a href="https://guelfi.com.br"><img src="https://img.shields.io/badge/SITE-0f1520?style=for-the-badge&logo=googlechrome&logoColor=3fd3c6" alt="Site guelfi.com.br" /></a>
-<a href="https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=12"><img src="https://img.shields.io/badge/BAIXAR%20CURRÍCULO-3fd3c6?style=for-the-badge&logo=readdotcv&logoColor=0a0e14" alt="Baixar currículo em PDF" /></a>
+<a href="https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=13"><img src="https://img.shields.io/badge/BAIXAR%20CURRÍCULO-3fd3c6?style=for-the-badge&logo=readdotcv&logoColor=0a0e14" alt="Baixar currículo em PDF" /></a>
 <a href="https://www.mobicard.com.br/@guelfi"><img src="https://img.shields.io/badge/MOBICARD-0f1520?style=for-the-badge&logo=contactlesspayment&logoColor=3fd3c6" alt="Mobicard" /></a>
 
 </div>
@@ -78,7 +78,7 @@
 <a href="https://www.linkedin.com/in/mguelfi/">LinkedIn</a> ·
 <a href="https://guelfi.com.br">guelfi.com.br</a> ·
 <a href="https://www.mobicard.com.br/@guelfi">Mobicard</a> ·
-<a href="https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=12">Currículo (PDF)</a><br/>
+<a href="https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=13">Currículo (PDF)</a><br/>
 guelfi@msn.com · (11) 97574-7470
 
 <br/>
