@@ -1,58 +1,88 @@
-# Marco Guelfi
+<div align="center">
 
-**Analista de Sistemas · Tech Lead · Desenvolvedor Full Stack Sênior C#/.NET/Java**
+<img src="profile/header.svg" width="100%" alt="Marco Guelfi — Analista de Sistemas, Tech Lead e Desenvolvedor Full Stack Sênior C#/.NET/Java" />
 
-+35 anos transformando necessidades de negócio em software — do MS-DOS à era da IA.
+<br/>
 
-💳 [Mobicard](https://www.mobicard.com.br/@guelfi) · 💼 [LinkedIn](https://www.linkedin.com/in/mguelfi/) · 🐙 [GitHub](https://github.com/guelfi) · 🌐 [guelfi.com.br](https://guelfi.com.br)
-📧 guelfi@msn.com · 📱 (11) 97574-7470
+<a href="https://www.linkedin.com/in/mguelfi/"><img src="https://img.shields.io/badge/LINKEDIN-0f1520?style=for-the-badge&logo=linkedin&logoColor=6c8cff" alt="LinkedIn" /></a>
+<a href="https://guelfi.com.br"><img src="https://img.shields.io/badge/SITE-0f1520?style=for-the-badge&logo=googlechrome&logoColor=3fd3c6" alt="Site guelfi.com.br" /></a>
+<a href="https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=12"><img src="https://img.shields.io/badge/BAIXAR%20CURRÍCULO-3fd3c6?style=for-the-badge&logo=readdotcv&logoColor=0a0e14" alt="Baixar currículo em PDF" /></a>
+<a href="https://www.mobicard.com.br/@guelfi"><img src="https://img.shields.io/badge/MOBICARD-0f1520?style=for-the-badge&logo=contactlesspayment&logoColor=3fd3c6" alt="Mobicard" /></a>
 
----
+</div>
 
-## O que eu entrego
+## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
+
+<p align="center">
+  <img src="profile/about-card.svg" width="880" alt="35 anos de TI, back-end C#/.NET e Java, liderança técnica e visão de produto. 4 PRs mesclados no Phonebox, que tem mais de 17 mil estrelas. Disponibilidade imediata." />
+</p>
 
 - **Back-end robusto em C#/.NET Core e Java** — APIs REST, integrações corporativas e sistemas de missão crítica
 - **Integração de sistemas** — TOTVS/RM.Labore, Sensedia API Management, Oracle/Winthor
-- **Liderança técnica** — direção de equipes e projetos, do entendimento do negócio à entrega em produção
-- **Visão de produto** — Product Owner com histórico comprovado: transformo requisitos de negócio em especificação executável
+- **Liderança técnica e visão de produto** — do entendimento do negócio à entrega em produção, como Tech Lead e Product Owner
 - **Infraestrutura e DevOps** — Docker, Linux, Nginx, CI/CD com GitHub Actions, Azure e Oracle Cloud
 
-## Experiência atual
+## <img src="profile/title-exp.svg" width="880" alt="02 / Experiência" />
 
-- **Desenvolvedor Sênior C#/.NET/Java** — **Xipptech / Xipp Benefícios** *(Abr/2026 — atual)*: desenvolvimento e evolução dos produtos **MeuRH360** em C#/.NET Core e **RH Protegido / EU Protegido** em Java, em ambiente de benefícios corporativos
-- **Product Owner** — **Mobicard** *(Mar/2022 — atual)*: plataforma de cartões de visita digital no ar e captando clientes — [mobicard.com.br](https://www.mobicard.com.br)
+<p align="center">
+  <img src="profile/experience.svg" width="880" alt="Xipptech (2026, atual), Mobicard (2022, atual), EBD, Kulltech, Lis2b/HeadsOn, Quatervois e e-commerce de alto volume de 2006 a 2013" />
+</p>
 
-### Trajetória recente
+## <img src="profile/title-projects.svg" width="880" alt="03 / Projetos" />
 
-| Período | Papel | Empresa |
-|---|---|---|
-| Ago/2025 — Mar/2026 | Analista de Sistemas | EBD — implantação de sistemas, integrações TOTVS/VAPZA/Sensedia, automações Python, Oracle/Winthor |
-| Jun/2024 — Jul/2025 | Tech Lead | Kulltech — .NET Core/C# com SQL Server, back-end e API REST |
-| Nov/2022 — Abr/2024 | Tech Lead | Lis2b/HeadsOn — C/C++ ISO8583 para instituição financeira, SLC (MongoDB + C#) para banco digital, Azure DevOps |
-| Jan/2014 — Dez/2021 | Sócio-proprietário & Gestor | Quatervois — empreendedorismo no varejo (5 lojas em SP) + loja virtual em nopCommerce (.NET) |
-| 2006 — 2013 | Coordenador / Líder Técnico / Dev Sênior .NET | FNAC Brasil (ITLab), SubMarino Viagens, Grupo B2W (Submarino/Americanas/Shoptime) e IDS Scheer (Ingram Micro) |
+<p align="center">
+  <a href="https://www.mobicard.com.br"><img src="profile/project-mobicard.svg" width="49%" alt="Mobicard: cartões de visita digitais, em produção" /></a>
+  <a href="https://github.com/guelfi/Batuara.net"><img src="profile/project-batuara.svg" width="49%" alt="Batuara.net: CMS da Casa de Caridade Caboclo Batuara" /></a>
+  <a href="https://github.com/guelfi/bela360"><img src="profile/project-bela360.svg" width="49%" alt="Bela360: gestão para salões e barbearias via WhatsApp" /></a>
+  <a href="https://github.com/guelfi/pet360"><img src="profile/project-pet360.svg" width="49%" alt="Pet360: SaaS para negócios pet" /></a>
+  <a href="https://github.com/guelfi/HealthCore"><img src="profile/project-healthcore.svg" width="49%" alt="HealthCore: gestão para clínicas e consultórios" /></a>
+  <a href="https://github.com/guelfi/allugme"><img src="profile/project-aluguel.svg" width="49%" alt="Alugue.me: aluguel de itens entre pessoas" /></a>
+  <a href="https://github.com/guelfi/Barbear.IA"><img src="profile/project-barbear.svg" width="49%" alt="Barbear.IA: agendamento inteligente para barbearias" /></a>
+  <a href="https://guelfi.com.br"><img src="profile/project-site.svg" width="49%" alt="guelfi.com.br: trajetória completa, currículo e contribuições open source" /></a>
+</p>
 
-## Projetos próprios
+## <img src="profile/title-oss.svg" width="880" alt="04 / Open Source" />
 
-Produtos SaaS e projetos que especifiquei, desenvolvi e mantenho:
+<p align="center">
+  <a href="https://github.com/ersinkoc/phonebox/pulls?q=is%3Apr+author%3Aguelfi+is%3Amerged"><img src="profile/project-phonebox.svg" width="49%" alt="Phonebox: PRs 1572, 1709, 1727 e 1794 mesclados" /></a>
+  <a href="https://github.com/Yg0rAndrade/carcara-code"><img src="profile/project-carcara.svg" width="49%" alt="Carcará Code: correção do ícone na dock do GNOME" /></a>
+</p>
 
-- **[Mobicard](https://www.mobicard.com.br)** — cartões de visita digitais *(em produção, captando clientes)*
-- **[Batuara.net](https://github.com/guelfi/Batuara.net)** — CMS exclusivo da Casa de Caridade Caboclo Batuara *(PublicWebsite + AdminDashboard para gestão da casa — projeto social open source)*
-- **[Alugue.me](https://github.com/guelfi/allugme)** — plataforma de aluguel de itens entre pessoas
-- **[HealthCore](https://github.com/guelfi/HealthCore)** — gestão para clínicas e consultórios
-- **[Pet360](https://github.com/guelfi/pet360)** — plataforma SaaS para negócios pet: clínicas, petshops, hotéis e creches *(prontuário eletrônico, carteira de vacinas e agendamento via WhatsApp)*
-- **[Bela360](https://github.com/guelfi/bela360)** — gestão e automação para salões de beleza e barbearias via WhatsApp *(agenda inteligente, CRM e fidelidade)*
-- **[Barbear.IA](https://github.com/guelfi/Barbear.IA)** — agendamento inteligente para barbearias
+- **[Phonebox](https://github.com/ersinkoc/phonebox)** — [#1572](https://github.com/ersinkoc/phonebox/pull/1572), [#1709](https://github.com/ersinkoc/phonebox/pull/1709), [#1727](https://github.com/ersinkoc/phonebox/pull/1727) e [#1794](https://github.com/ersinkoc/phonebox/pull/1794) mesclados pelo mantenedor, em Kotlin (Android) e JavaScript, com i18n em 24 variantes de idioma e testes automatizados de UI.
+- **[Carcará Code](https://github.com/Yg0rAndrade/carcara-code)** — [correção aceita](https://github.com/guelfi/carcara-code/commit/e9c69955d8a4d543745e5c397872c7c769e5b904) de compatibilidade no Linux/GNOME (`app_id` ASCII em Electron).
 
-## Contribuições Open Source
+## <img src="profile/title-stack.svg" width="880" alt="05 / Stack" />
 
-- **[Phonebox](https://github.com/ersinkoc/phonebox)** *(+16k estrelas · projeto open source que transforma um Android em terminal/painel de controle estilo Steam Deck para Windows, Linux e macOS)* — **[PR #1572](https://github.com/ersinkoc/phonebox/pull/1572)** aceita e mesclada pelo mantenedor ([meu fork](https://github.com/guelfi/phonebox)): implementei em Kotlin (Android) e JavaScript o acesso às configurações de mídia do celular no Windows/Linux, seleção de fonte por widget (*Now playing*) com i18n em 24 variantes de idioma, persistência da escolha e testes automatizados de UI.
-- **[Carcará Code](https://github.com/Yg0rAndrade/carcara-code)** *(IDE minimalista para Claude Code)* — PR enviada e aceita pelo mantenedor original ([commit](https://github.com/guelfi/carcara-code/commit/e9c69955d8a4d543745e5c397872c7c769e5b904)): identifiquei e corrigi bug de compatibilidade no Linux/GNOME (`app_id` ASCII em Electron para agrupamento correto do ícone na dock).
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,python,cpp,js,ts,nodejs,react,angular,php,laravel,mysql,postgres,mongodb,docker,nginx,linux,azure,githubactions&theme=dark&perline=10" alt="C#, .NET, Java, Python, C++, JavaScript, TypeScript, Node.js, React, Angular, PHP, Laravel, MySQL, PostgreSQL, MongoDB, Docker, Nginx, Linux, Azure e GitHub Actions" />
+</p>
 
-## Stack
+◆ **LINGUAGENS**<br>
+<kbd>C#</kbd> <kbd>Java</kbd> <kbd>Python</kbd> <kbd>C/C++</kbd> <kbd>JavaScript</kbd> <kbd>TypeScript</kbd> <kbd>PHP</kbd> <kbd>SQL</kbd>
 
-`C#` `.NET / .NET Core` `Java` `Python` `C/C++` `JavaScript/TypeScript` `Node.js` `React` `Angular` `PHP` `Laravel` `SQL Server` `Oracle` `MongoDB` `PostgreSQL` `MySQL` `Docker` `Nginx` `Linux` `Azure` `Oracle Cloud` `GitHub Actions` `CI/CD` `SCRUM`
+◆ **FRAMEWORKS**<br>
+<kbd>.NET / .NET Core</kbd> <kbd>ASP.NET</kbd> <kbd>React</kbd> <kbd>Angular</kbd> <kbd>Node.js</kbd> <kbd>Laravel</kbd>
 
----
+◆ **BANCOS DE DADOS**<br>
+<kbd>SQL Server</kbd> <kbd>Oracle</kbd> <kbd>PostgreSQL</kbd> <kbd>MySQL</kbd> <kbd>MongoDB</kbd>
 
-📄 **[Currículo completo (PDF)](https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=12)** · **Disponibilidade:** Imediata para novos projetos e desafios
+◆ **CLOUD, DEVOPS E IA**<br>
+<kbd>Azure</kbd> <kbd>Oracle Cloud</kbd> <kbd>Docker</kbd> <kbd>Nginx</kbd> <kbd>Linux</kbd> <kbd>GitHub Actions</kbd> <kbd>CI/CD</kbd> <kbd>Claude Code</kbd> <kbd>SCRUM</kbd>
+
+## <img src="profile/title-contact.svg" width="880" alt="06 / Contato" />
+
+<div align="center">
+
+<p><em>Disponibilidade imediata para novos projetos e desafios.</em></p>
+
+<a href="https://www.linkedin.com/in/mguelfi/">LinkedIn</a> ·
+<a href="https://guelfi.com.br">guelfi.com.br</a> ·
+<a href="https://www.mobicard.com.br/@guelfi">Mobicard</a> ·
+<a href="https://www.guelfi.com.br/assets/cv/Marco-Guelfi-CV2026.pdf?v=12">Currículo (PDF)</a><br/>
+guelfi@msn.com · (11) 97574-7470
+
+<br/>
+
+<img src="profile/footer.svg" width="100%" alt="Disponibilidade imediata para novos projetos e desafios" />
+
+</div>
