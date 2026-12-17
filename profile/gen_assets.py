@@ -97,15 +97,16 @@ def about() -> None:
     body = card(W, H)
     for i, l in enumerate(lines):
         body += text(32, 56 + i * 28, l, 18, TEXT, 500)
-    tiles = [("35+", "anos em TI"), ("23", "anos de C# / .NET"), ("Remoto", "ou híbrido em São Paulo"), ("Imediata", "disponibilidade")]
-    tw, gap = 195, 16
+    tiles = [("35+", "anos em TI"), ("Open Source", "contribuições em projetos abertos"), ("Imediata", "disponibilidade")]
+    gap = 16
+    tw = (816 - gap * (len(tiles) - 1)) / len(tiles)
     for i, (big, small) in enumerate(tiles):
         x = 32 + i * (tw + gap)
         body += (f'<rect x="{x}" y="150" width="{tw}" height="76" rx="12" fill="{PANEL2}" stroke="{BORDER}"/>'
                  + text(x + 16, 186, big, 26, TEAL, 800, True)
                  + text(x + 16, 210, small, 13, MUTED, 500))
     save("about-card.svg", svg(W, H, body, "Sobre Marco Guelfi",
-                               "35 anos de TI, 23 anos de C# e .NET, back-end e Java, liderança técnica e visão de produto. Atua remoto ou híbrido em São Paulo. Disponibilidade imediata."))
+                               "35 anos de TI, back-end C#/.NET e Java, liderança técnica e visão de produto. Contribuidor open source. Disponibilidade imediata."))
 
 
 # ================================================================== experiência

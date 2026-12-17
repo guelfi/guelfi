@@ -14,7 +14,7 @@
 ## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
 <p align="center">
-  <img src="profile/about-card.svg" width="880" alt="35 anos de TI, 23 anos de C# e .NET, back-end e Java, liderança técnica e visão de produto. Atua remoto ou híbrido em São Paulo. Disponibilidade imediata." />
+  <img src="profile/about-card.svg" width="880" alt="35 anos de TI, back-end C#/.NET e Java, liderança técnica e visão de produto. Contribuidor open source. Disponibilidade imediata." />
 </p>
 
 - **Back-end robusto em C#/.NET Core e Java** — APIs REST, integrações corporativas e sistemas de missão crítica
