@@ -21,7 +21,7 @@ def header() -> None:
         "construindo APIs REST em C# e .NET Core",
         "liderando times e produtos de ponta a ponta",
         "contribuindo com open source no Phonebox",
-        "orquestrando agentes de IA com Claude Code",
+        "Orquestrando agentes de IA em projetos reais",
     ]
     slot = 3.6
     total = slot * len(phrases)
